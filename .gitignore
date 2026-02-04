@@ -1,0 +1,7 @@
+models/
+*.safetensors
+*.bin
+*.pt
+data/
+venv/
+.env
